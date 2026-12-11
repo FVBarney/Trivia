@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>⚡ ANIME QUIZ ⚡</h1>
+        <p class="subtitle">¿Cuánto sabes sobre el mundo del anime?</p>
+
+        <div class="quiz-box">
+
+            <div class="quiz-header">
+                <span id="question-number">Pregunta 1 de 10</span>
+                <span id="score">Puntos: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Pregunta aquí</h2>
+
+            <div id="answers" class="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" onclick="nextQuestion()">
+                Siguiente ➜
+            </button>
+
+        </div>
+
+        <div id="result" class="result hidden">
+            <h2>🏆 ¡Quiz terminado!</h2>
+            <p id="final-score"></p>
+            <p id="message"></p>
+            <button onclick="restartQuiz()">Volver a jugar</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
